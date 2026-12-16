@@ -1,0 +1,10 @@
+{
+  "description": "Presenta proyectos, habilidades y experiencia en un portafolio web profesional para ayudar a creativos y profesionales a destacar su trabajo y atraer oportunidades.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
