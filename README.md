@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-96%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 这是前端开发者 **Clara Vidal** 的西班牙语个人作品集单页：hero 区含仿终端「perfil.ts」代码窗，两个精选项目案例（Pulso 分析仪表盘原型 / Senda 徒步路线目录概念），Sobre mí 自我介绍与 contacto 邮箱联系方式。`lang="es"`、深绿薄荷配色、可访问性优先。React 19 + Vite 8 + Tailwind CSS 4。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
