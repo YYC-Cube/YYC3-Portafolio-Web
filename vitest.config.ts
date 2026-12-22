@@ -10,7 +10,7 @@ export default defineConfig({
     include: ["tests/**/*.test.{ts,tsx}", "src/**/*.test.{ts,tsx}"],
     coverage: {
       provider: "v8",
-      reporter: ["text"],
+      reporter: ["text", "json-summary"],
       include: ["src/App.tsx"],
       exclude: ["src/**/*.d.ts", "src/main.tsx", "**/*.test.*", "**/__tests__/**"],
       thresholds: {"statements": 93, "branches": 95, "functions": 93, "lines": 96},
