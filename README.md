@@ -24,6 +24,21 @@
 
 这是前端开发者 **Clara Vidal** 的西班牙语个人作品集单页：hero 区含仿终端「perfil.ts」代码窗，两个精选项目案例（Pulso 分析仪表盘原型 / Senda 徒步路线目录概念），Sobre mí 自我介绍与 contacto 邮箱联系方式。`lang="es"`、深绿薄荷配色、可访问性优先。React 19 + Vite 8 + Tailwind CSS 4。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
+## 🌍 设计语言 · Design Language
+
+**双语全局全维度覆盖 / Bilingual global coverage in all dimensions**
+
+- 当前语种 / Current language：**中文 / Chinese**（默认显示 / default display）
+- 副语种 / Secondary language：English
+- 可安装 YYC³ 自研语言包 / Installable YYC³ self-developed i18n package：
+
+```bash
+npm i @yyc3/i18n-core
+```
+
+> `@yyc3/i18n-core` 是 YYC³（YanYuCloudCube）智能应用链中的国际化基础设施层，为整个生态提供多语言、AI 翻译、MCP 协议集成能力——YYC³ 生态「五高五标五化五维」核心理念在国际化领域的具体落地。
+> `@yyc3/i18n-core` is the i18n infrastructure layer of the YYC³ (YanYuCloudCube) intelligent application chain, providing multilingual support, AI translation and MCP protocol integration — a concrete implementation of the YYC³ "Five-High, Five-Standard, Five-Transformation, Five-Dimension" philosophy.
+
 ## 特性
 
 - **单页作品集**（`src/App.tsx`）：hero、proyectos 精选案例、sobre mí 与 contacto 四区，语义化 section + `aria-labelledby` 标题锚点导航。
