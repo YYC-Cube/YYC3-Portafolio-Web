@@ -1,10 +1,15 @@
 {
-  "description": "Presenta proyectos, habilidades y experiencia en un portafolio web profesional para ayudar a creativos y profesionales a destacar su trabajo y atraer oportunidades.",
+  "description": "展示项目、技能与经验的专业前端作品集网站。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "Clara Vidal · YYC³ 前端作品集",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
